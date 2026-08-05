@@ -1,0 +1,8 @@
+{
+    "name": "simplebw",
+    "creator": "sweady & walter7 (diboof & Jqsie)",
+    "description": "Make your Bedwars gaming experience more comfortable",
+    "version": "0.1",
+    "entry": "index.js",
+    "requires": ["Vigilance"]
+}
